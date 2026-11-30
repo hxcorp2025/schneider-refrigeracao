@@ -35,6 +35,8 @@ CIDADES = {
     "ar-condicionado-porto-alegre": "Porto Alegre", "ar-condicionado-sao-leopoldo": "São Leopoldo",
     "ar-condicionado-sapiranga": "Sapiranga", "ar-condicionado-sapucaia-do-sul": "Sapucaia do Sul",
     "ar-condicionado-viamao": "Viamão",
+    "ar-condicionado-xangri-la": "Xangri-lá",
+    "ar-condicionado-imbe-e-tramandai": ("Imbé e Tramandaí", "Imbé", "Tramandaí"),
 }
 
 
@@ -184,7 +186,10 @@ def alvo_existe(href, mapa):
 
 def texto_cidade(slug, dados):
     t = dados["_texto"]
-    return re.sub(re.escape(CIDADES[slug]), "CIDADE", t, flags=re.I).split()
+    nomes = CIDADES[slug] if isinstance(CIDADES[slug], tuple) else (CIDADES[slug],)
+    for nome in nomes:                   # página de duas cidades: o nome composto primeiro, depois cada um
+        t = re.sub(re.escape(nome), "CIDADE", t, flags=re.I)
+    return t.split()
 
 
 def conferir(mapa, lidas):

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Calculadora de BTU e de Gasto de Luz do Ar Condicionado | Schneider Refrigeração</title>
-  <meta name="description" content="Descubra quantos BTUs o ar condicionado do seu cômodo precisa e quanto ele vai gastar de luz por mês. Calculadora grátis, com tabela de BTU por m².">
+  <meta name="description" content="Descubra quantos BTUs o ar condicionado do seu cômodo precisa e quanto ele gasta de luz por mês. Calculadora grátis, com tabela de BTU e de consumo.">
   <link rel="canonical" href="https://refrigeracaoschneider.com.br/calculadora-de-btu/">
   <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Schneider Refrigeração">
   <meta property="og:title" content="Calculadora de BTU e de gasto de luz | Schneider Refrigeração">
-  <meta property="og:description" content="Descubra quantos BTUs o ar condicionado do seu cômodo precisa e quanto ele vai gastar de luz por mês. Calculadora grátis, com tabela de BTU por m².">
+  <meta property="og:description" content="Descubra quantos BTUs o ar condicionado do seu cômodo precisa e quanto ele gasta de luz por mês. Calculadora grátis, com tabela de BTU e de consumo.">
   <meta property="og:url" content="https://refrigeracaoschneider.com.br/calculadora-de-btu/">
   <meta property="og:image" content="https://refrigeracaoschneider.com.br/img/og.jpg">
 
@@ -101,6 +101,22 @@
     },
     {
       "@type": "Question",
+      "name": "Quanto gasta um ar condicionado de 12.000 BTUs por mês?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ligado 8 horas por dia, cerca de 198 kWh no modelo convencional e 119 kWh no inverter. Com a luz a R$ 1,00 por kWh, dá R$ 198 e R$ 119 por mês. Pra outro número de horas ou outro preço do kWh, mude os campos da calculadora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O ar condicionado gasta muita luz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gasta mais quando está no tamanho errado pro cômodo, com o filtro sujo ou ligado com porta e janela abertas. Do tamanho certo, limpo e inverter, ele gasta bem menos: um 9.000 BTUs inverter ligado 8 horas por dia fica perto de 89 kWh por mês."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Quanto custa instalar o ar condicionado?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -174,7 +190,7 @@
           <a href="/">Início</a> <span>/</span> <span>Calculadora de BTU</span>
         </nav>
         <span class="eyebrow">Ferramenta grátis</span>
-        <h1>Calculadora de BTU: qual ar condicionado serve no seu cômodo</h1>
+        <h1>Calculadora de BTU e de gasto de luz do ar condicionado</h1>
         <p class="hero-sub">Informe o tamanho do cômodo, quantas pessoas usam e se bate <strong>sol da tarde</strong>. A calculadora mostra o BTU certo e quanto o aparelho vai gastar de luz por mês.</p>
       </div>
     </section>
@@ -270,7 +286,24 @@
     <section class="section">
       <div class="container">
         <div class="article-body">
-          <h2>Quanto o ar condicionado gasta de luz</h2>
+          <h2 id="quanto-gasta">Quanto gasta um ar condicionado por mês</h2>
+          <p>Ligado 8 horas por dia, um ar condicionado de 12.000 BTUs gasta perto de 198 kWh por mês no modelo convencional e 119 kWh no inverter. A tabela usa a luz a R$ 1,00 por kWh, o mesmo preço de referência da calculadora. Nesse preço, o valor em reais é igual ao número de kWh. Na sua conta, multiplique os kWh pelo preço do kWh que vem na fatura.</p>
+        </div>
+        <div class="btu-table-wrap">
+          <table class="btu-table">
+            <thead><tr><th>Aparelho</th><th>Convencional</th><th>Inverter</th></tr></thead>
+            <tbody>
+              <tr><td>9.000 BTUs</td><td>R$ 148 (148 kWh)</td><td>R$ 89 (89 kWh)</td></tr>
+              <tr><td>12.000 BTUs</td><td>R$ 198 (198 kWh)</td><td>R$ 119 (119 kWh)</td></tr>
+              <tr><td>18.000 BTUs</td><td>R$ 297 (297 kWh)</td><td>R$ 178 (178 kWh)</td></tr>
+              <tr><td>24.000 BTUs</td><td>R$ 396 (396 kWh)</td><td>R$ 237 (237 kWh)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="article-body" style="margin-top:32px;">
+          <h3>Quanto gasta por hora</h3>
+          <p>Por hora de uso, um 9.000 BTUs gasta perto de 0,62 kWh no convencional e 0,37 kWh no inverter. Um 12.000 BTUs gasta 0,82 e 0,49 kWh, e um 18.000 BTUs, 1,24 e 0,74 kWh.</p>
+          <h3>Como a conta é feita</h3>
           <p>O gasto depende do tamanho do aparelho, das horas de uso e do preço do kWh na sua conta. A calculadora considera:</p>
           <ul>
             <li>o compressor funcionando 75% do tempo em que o ar fica ligado, porque ele para quando o cômodo chega na temperatura;</li>
@@ -301,6 +334,14 @@
           <details>
             <summary>O inverter gasta menos mesmo?</summary>
             <p>Gasta, principalmente pra quem usa o ar muitas horas por dia. Em vez de ligar e desligar o compressor, ele reduz a velocidade quando o cômodo chega na temperatura. Na nossa estimativa, que é conservadora, ele gasta 40% menos que um convencional do mesmo tamanho.</p>
+          </details>
+          <details>
+            <summary>Quanto gasta um ar condicionado de 12.000 BTUs por mês?</summary>
+            <p>Ligado 8 horas por dia, cerca de 198 kWh no modelo convencional e 119 kWh no inverter. Com a luz a R$ 1,00 por kWh, dá R$ 198 e R$ 119 por mês. Pra outro número de horas ou outro preço do kWh, mude os campos da calculadora.</p>
+          </details>
+          <details>
+            <summary>O ar condicionado gasta muita luz?</summary>
+            <p>Gasta mais quando está no tamanho errado pro cômodo, com o filtro sujo ou ligado com porta e janela abertas. Do tamanho certo, limpo e inverter, ele gasta bem menos: um 9.000 BTUs inverter ligado 8 horas por dia fica perto de 89 kWh por mês.</p>
           </details>
           <details>
             <summary>Quanto custa instalar o ar condicionado?</summary>

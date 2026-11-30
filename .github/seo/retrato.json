@@ -107,7 +107,7 @@
   "links_internos_no_texto": 13,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Ar condicionado em Cachoeirinha | Schneider Refrigeração",
-  "palavras": 638,
+  "palavras": 639,
   "robots": "",
   "texto_igual_com": "ar-condicionado-sapiranga",
   "texto_igual_max": 0.42,
@@ -143,7 +143,7 @@
   "links_internos_no_texto": 14,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Ar condicionado em Campo Bom | Schneider Refrigeração",
-  "palavras": 621,
+  "palavras": 623,
   "robots": "",
   "texto_igual_com": "ar-condicionado-sapiranga",
   "texto_igual_max": 0.42,
@@ -201,6 +201,8 @@
   ],
   "h2": [
    "Casa de praia pronta pro verão",
+   "Instalação de ar condicionado em Capão da Canoa",
+   "Conserto de ar condicionado em Capão da Canoa",
    "Onde atendemos no litoral",
    "Perguntas de quem tem casa no litoral",
    "Quer a casa de praia pronta pro verão?"
@@ -208,13 +210,13 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 10,
+  "links_internos_no_texto": 12,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Ar condicionado em Capão da Canoa e no litoral norte | Schneider Refrigeração",
-  "palavras": 572,
+  "palavras": 843,
   "robots": "",
-  "texto_igual_com": "ar-condicionado-porto-alegre",
-  "texto_igual_max": 0.32,
+  "texto_igual_com": "ar-condicionado-xangri-la",
+  "texto_igual_max": 0.34,
   "tipos": [
    "Answer",
    "BreadcrumbList",
@@ -247,7 +249,7 @@
   "links_internos_no_texto": 13,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Ar condicionado em Esteio | Schneider Refrigeração",
-  "palavras": 613,
+  "palavras": 614,
   "robots": "",
   "texto_igual_com": "ar-condicionado-campo-bom",
   "texto_igual_max": 0.4,
@@ -298,6 +300,42 @@
    "Service"
   ],
   "titulo": "Ar Condicionado em Gravataí: Instalação, Limpeza e Conserto | Schneider Refrigeração"
+ },
+ "/ar-condicionado-imbe-e-tramandai/": {
+  "canonical": "https://refrigeracaoschneider.com.br/ar-condicionado-imbe-e-tramandai/",
+  "descricao": "Instalação, limpeza, conserto e carga de gás de ar condicionado em Imbé e Tramandaí, pra quem mora o ano todo ou só no verão. Orçamento pelo WhatsApp.",
+  "h1": [
+   "Ar condicionado em Imbé e Tramandaí"
+  ],
+  "h2": [
+   "Moradia o ano todo e casa de veraneio",
+   "Instalação de ar condicionado em Imbé e Tramandaí",
+   "Conserto de ar condicionado em Imbé e Tramandaí",
+   "Onde atendemos em Imbé e Tramandaí",
+   "Perguntas de quem mora ou veraneia em Imbé e Tramandaí",
+   "Precisando de ar condicionado em Imbé ou Tramandaí?"
+  ],
+  "ids_negocio": [
+   "https://refrigeracaoschneider.com.br/#business"
+  ],
+  "links_internos_no_texto": 14,
+  "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
+  "og_title": "Ar condicionado em Imbé e Tramandaí | Schneider Refrigeração",
+  "palavras": 747,
+  "robots": "",
+  "texto_igual_com": "ar-condicionado-sapiranga",
+  "texto_igual_max": 0.42,
+  "tipos": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "HVACBusiness",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "titulo": "Ar Condicionado em Imbé e Tramandaí | Schneider Refrigeração"
  },
  "/ar-condicionado-nao-gela/": {
   "canonical": "https://refrigeracaoschneider.com.br/ar-condicionado-nao-gela/",
@@ -385,7 +423,7 @@
   "links_internos_no_texto": 14,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Ar condicionado em Porto Alegre, em todos os bairros | Schneider Refrigeração",
-  "palavras": 568,
+  "palavras": 571,
   "robots": "",
   "texto_igual_com": "ar-condicionado-sapiranga",
   "texto_igual_max": 0.4,
@@ -457,7 +495,7 @@
   "links_internos_no_texto": 13,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Ar condicionado em Sapiranga | Schneider Refrigeração",
-  "palavras": 586,
+  "palavras": 587,
   "robots": "",
   "texto_igual_com": "ar-condicionado-campo-bom",
   "texto_igual_max": 0.43,
@@ -493,7 +531,7 @@
   "links_internos_no_texto": 13,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Ar condicionado em Sapucaia do Sul | Schneider Refrigeração",
-  "palavras": 652,
+  "palavras": 655,
   "robots": "",
   "texto_igual_com": "ar-condicionado-sapiranga",
   "texto_igual_max": 0.43,
@@ -545,6 +583,42 @@
   ],
   "titulo": "Ar Condicionado em Viamão: Instalação, Limpeza e Conserto | Schneider Refrigeração"
  },
+ "/ar-condicionado-xangri-la/": {
+  "canonical": "https://refrigeracaoschneider.com.br/ar-condicionado-xangri-la/",
+  "descricao": "Instalação, limpeza e conserto de ar condicionado em Xangri-lá, Atlântida, Rainha do Mar e nas outras praias. Visita agendada pelo WhatsApp antes da temporada.",
+  "h1": [
+   "Ar condicionado em Xangri-lá e Atlântida"
+  ],
+  "h2": [
+   "Nove praias, visita com hora marcada",
+   "Instalação de ar condicionado em Xangri-lá",
+   "Conserto de ar condicionado em Xangri-lá",
+   "Praias atendidas em Xangri-lá",
+   "Perguntas de quem tem casa em Xangri-lá",
+   "Quer a casa de Xangri-lá pronta pro verão?"
+  ],
+  "ids_negocio": [
+   "https://refrigeracaoschneider.com.br/#business"
+  ],
+  "links_internos_no_texto": 13,
+  "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
+  "og_title": "Ar condicionado em Xangri-lá e Atlântida | Schneider Refrigeração",
+  "palavras": 733,
+  "robots": "",
+  "texto_igual_com": "ar-condicionado-imbe-e-tramandai",
+  "texto_igual_max": 0.35,
+  "tipos": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "HVACBusiness",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "titulo": "Ar Condicionado em Xangri-lá e Atlântida | Schneider"
+ },
  "/ar-quente-no-inverno/": {
   "canonical": "https://refrigeracaoschneider.com.br/ar-quente-no-inverno/",
   "descricao": "Ar condicionado no modo quente gasta muito? Mito. Veja o comparativo de consumo com aquecedor elétrico, radiador a óleo e halógeno, e por que o inverter é a forma mais barata de aquecer a casa.",
@@ -578,14 +652,14 @@
  },
  "/calculadora-de-btu/": {
   "canonical": "https://refrigeracaoschneider.com.br/calculadora-de-btu/",
-  "descricao": "Descubra quantos BTUs o ar condicionado do seu cômodo precisa e quanto ele vai gastar de luz por mês. Calculadora grátis, com tabela de BTU por m².",
+  "descricao": "Descubra quantos BTUs o ar condicionado do seu cômodo precisa e quanto ele gasta de luz por mês. Calculadora grátis, com tabela de BTU e de consumo.",
   "h1": [
-   "Calculadora de BTU: qual ar condicionado serve no seu cômodo"
+   "Calculadora de BTU e de gasto de luz do ar condicionado"
   ],
   "h2": [
    "Como a conta é feita",
    "Tabela rápida de BTU por tamanho",
-   "Quanto o ar condicionado gasta de luz",
+   "Quanto gasta um ar condicionado por mês",
    "Perguntas sobre BTU e consumo",
    "Já sabe o BTU? Agora é instalar direito."
   ],
@@ -593,7 +667,7 @@
   "links_internos_no_texto": 2,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Calculadora de BTU e de gasto de luz | Schneider Refrigeração",
-  "palavras": 697,
+  "palavras": 964,
   "robots": "",
   "tipos": [
    "Answer",
@@ -624,10 +698,10 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 16,
+  "links_internos_no_texto": 18,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Carga de gás de ar condicionado em Porto Alegre | Schneider Refrigeração",
-  "palavras": 714,
+  "palavras": 726,
   "robots": "",
   "tipos": [
    "Answer",
@@ -655,10 +729,10 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 14,
+  "links_internos_no_texto": 16,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Cidades atendidas | Schneider Refrigeração",
-  "palavras": 302,
+  "palavras": 303,
   "robots": "",
   "tipos": [
    "Answer",
@@ -754,10 +828,10 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 17,
+  "links_internos_no_texto": 19,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Instalação de ar condicionado em Porto Alegre | Schneider Refrigeração",
-  "palavras": 857,
+  "palavras": 865,
   "robots": "",
   "tipos": [
    "Answer",
@@ -807,7 +881,7 @@
  },
  "/manutencao-e-conserto/": {
   "canonical": "https://refrigeracaoschneider.com.br/manutencao-e-conserto/",
-  "descricao": "Manutenção e conserto de ar condicionado em Porto Alegre e região metropolitana. Ar não gela, pinga ou desliga sozinho? Diagnóstico no local e orçamento na hora pelo WhatsApp.",
+  "descricao": "Assistência técnica, manutenção e conserto de ar condicionado em Porto Alegre e região. Ar não gela, pinga ou desliga sozinho? Diagnóstico e orçamento no local.",
   "h1": [
    "Manutenção e conserto de ar condicionado em Porto Alegre"
   ],
@@ -822,10 +896,10 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 19,
+  "links_internos_no_texto": 21,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
   "og_title": "Manutenção e conserto de ar condicionado em Porto Alegre | Schneider Refrigeração",
-  "palavras": 670,
+  "palavras": 761,
   "robots": "",
   "tipos": [
    "Answer",

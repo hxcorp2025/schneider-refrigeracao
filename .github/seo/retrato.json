@@ -18,10 +18,10 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 25,
+  "links_internos_no_texto": 29,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
-  "og_title": "Schneider Refrigeração | Ar condicionado em Porto Alegre",
-  "palavras": 1009,
+  "og_title": "Schneider Refrigeração | Ar condicionado e refrigeração em Porto Alegre",
+  "palavras": 1030,
   "robots": "",
   "tipos": [
    "Answer",
@@ -33,7 +33,7 @@
    "Question",
    "Service"
   ],
-  "titulo": "Ar Condicionado em Porto Alegre: Instalação, Limpeza e Carga de Gás | Schneider Refrigeração"
+  "titulo": "Ar Condicionado e Refrigeração em Porto Alegre e Região | Schneider"
  },
  "/404.html": {
   "canonical": null,
@@ -180,7 +180,7 @@
   "palavras": 559,
   "robots": "",
   "texto_igual_com": "ar-condicionado-porto-alegre",
-  "texto_igual_max": 0.37,
+  "texto_igual_max": 0.36,
   "tipos": [
    "Answer",
    "BreadcrumbList",
@@ -407,9 +407,9 @@
  },
  "/ar-condicionado-porto-alegre/": {
   "canonical": "https://refrigeracaoschneider.com.br/ar-condicionado-porto-alegre/",
-  "descricao": "Instalação, limpeza, conserto e carga de gás de ar condicionado em Porto Alegre, da Zona Sul à Zona Norte. Garantia por escrito e orçamento grátis pelo WhatsApp.",
+  "descricao": "Técnico de ar condicionado em todos os bairros de Porto Alegre: instalação, limpeza, conserto e carga de gás. Garantia por escrito e orçamento grátis no WhatsApp.",
   "h1": [
-   "Ar condicionado em Porto Alegre, em todos os bairros"
+   "Técnico de ar condicionado em Porto Alegre, em todos os bairros"
   ],
   "h2": [
    "A Schneider em Porto Alegre",
@@ -422,11 +422,11 @@
   ],
   "links_internos_no_texto": 13,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
-  "og_title": "Ar condicionado em Porto Alegre, em todos os bairros | Schneider Refrigeração",
-  "palavras": 551,
+  "og_title": "Técnico de ar condicionado em Porto Alegre | Schneider Refrigeração",
+  "palavras": 553,
   "robots": "",
   "texto_igual_com": "ar-condicionado-sapiranga",
-  "texto_igual_max": 0.38,
+  "texto_igual_max": 0.36,
   "tipos": [
    "Answer",
    "BreadcrumbList",
@@ -437,7 +437,7 @@
    "Question",
    "Service"
   ],
-  "titulo": "Ar Condicionado em Porto Alegre: Atendimento em Todos os Bairros | Schneider Refrigeração"
+  "titulo": "Técnico de Ar Condicionado em Porto Alegre | Schneider"
  },
  "/ar-condicionado-sao-leopoldo/": {
   "canonical": "https://refrigeracaoschneider.com.br/ar-condicionado-sao-leopoldo/",
@@ -779,6 +779,43 @@
   ],
   "titulo": "Refrigeração Comercial em Porto Alegre | Câmara Fria, Balcões e PMOC | Schneider Refrigeração"
  },
+ "/conserto-de-ar-condicionado-porto-alegre/": {
+  "canonical": "https://refrigeracaoschneider.com.br/conserto-de-ar-condicionado-porto-alegre/",
+  "descricao": "Conserto e manutenção de ar condicionado em Porto Alegre: ar que não gela, pinga ou desliga sozinho. Diagnóstico no local e orçamento antes do reparo.",
+  "h1": [
+   "Conserto e manutenção de ar condicionado em Porto Alegre"
+  ],
+  "h2": [
+   "Como funciona o conserto",
+   "Os defeitos que mais aparecem no calor",
+   "Antes de chamar, confira 3 coisas",
+   "Manutenção preventiva",
+   "Vale consertar ou trocar?",
+   "Por que chamar antes da onda de calor",
+   "Bairros de Porto Alegre",
+   "Perguntas sobre conserto em Porto Alegre",
+   "Seu ar parou em Porto Alegre?"
+  ],
+  "ids_negocio": [
+   "https://refrigeracaoschneider.com.br/#business"
+  ],
+  "links_internos_no_texto": 10,
+  "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
+  "og_title": "Conserto de ar condicionado em Porto Alegre | Schneider Refrigeração",
+  "palavras": 751,
+  "robots": "",
+  "tipos": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "HVACBusiness",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "titulo": "Conserto de Ar Condicionado em Porto Alegre | Schneider"
+ },
  "/diagnostico-de-ar-condicionado/": {
   "canonical": "https://refrigeracaoschneider.com.br/diagnostico-de-ar-condicionado/",
   "descricao": "Seu ar condicionado não gela, pinga, não liga ou faz barulho? Responda até 3 perguntas e veja a causa provável, o que conferir em casa e quando chamar o técnico.",
@@ -810,11 +847,48 @@
   ],
   "titulo": "Ar Condicionado com Defeito? Diagnóstico Online | Schneider"
  },
- "/instalacao-de-ar-condicionado/": {
-  "canonical": "https://refrigeracaoschneider.com.br/instalacao-de-ar-condicionado/",
-  "descricao": "Instalação de ar condicionado split em Porto Alegre e região metropolitana com garantia por escrito, vácuo na linha e acabamento caprichado. Orçamento grátis pelo WhatsApp.",
+ "/instalacao-de-ar-condicionado-porto-alegre/": {
+  "canonical": "https://refrigeracaoschneider.com.br/instalacao-de-ar-condicionado-porto-alegre/",
+  "descricao": "Instalação de split em apartamento, casa ou escritório em Porto Alegre, dentro da regra do condomínio. Vácuo na linha, garantia por escrito e orçamento grátis.",
   "h1": [
    "Instalação de ar condicionado em Porto Alegre"
+  ],
+  "h2": [
+   "Do orçamento ao ar gelando, em 3 passos",
+   "Apartamento em Porto Alegre: onde a condensadora pode ficar",
+   "Prédio antigo no Centro, na Cidade Baixa ou no Bom Fim",
+   "Casa com pátio na Zona Sul",
+   "Escritório, consultório ou loja",
+   "Quando agendar",
+   "Bairros de Porto Alegre",
+   "Perguntas sobre instalação em Porto Alegre",
+   "Vai instalar ar condicionado em Porto Alegre?"
+  ],
+  "ids_negocio": [
+   "https://refrigeracaoschneider.com.br/#business"
+  ],
+  "links_internos_no_texto": 10,
+  "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
+  "og_title": "Instalação de ar condicionado em Porto Alegre | Schneider Refrigeração",
+  "palavras": 822,
+  "robots": "",
+  "tipos": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "HVACBusiness",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "titulo": "Instalação de Ar Condicionado em Porto Alegre | Schneider"
+ },
+ "/instalacao-de-ar-condicionado/": {
+  "canonical": "https://refrigeracaoschneider.com.br/instalacao-de-ar-condicionado/",
+  "descricao": "Instalação de ar condicionado split com garantia por escrito, vácuo na linha e acabamento caprichado, na Grande Porto Alegre. Orçamento grátis pelo WhatsApp.",
+  "h1": [
+   "Instalação de ar condicionado com garantia por escrito"
   ],
   "h2": [
    "Comprou o ar na promoção? A gente instala.",
@@ -828,10 +902,10 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 19,
+  "links_internos_no_texto": 21,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
-  "og_title": "Instalação de ar condicionado em Porto Alegre | Schneider Refrigeração",
-  "palavras": 860,
+  "og_title": "Instalação de ar condicionado com garantia por escrito | Schneider Refrigeração",
+  "palavras": 894,
   "robots": "",
   "tipos": [
    "Answer",
@@ -843,13 +917,50 @@
    "Service",
    "State"
   ],
-  "titulo": "Instalação de Ar Condicionado em Porto Alegre | Orçamento Grátis | Schneider Refrigeração"
+  "titulo": "Instalação de Ar Condicionado com Garantia por Escrito | Schneider"
+ },
+ "/limpeza-de-ar-condicionado-porto-alegre/": {
+  "canonical": "https://refrigeracaoschneider.com.br/limpeza-de-ar-condicionado-porto-alegre/",
+  "descricao": "Higienização de ar condicionado em Porto Alegre: serpentina, bandeja, turbina e dreno, sem cheiro de mofo. Vários aparelhos na mesma visita saem mais em conta.",
+  "h1": [
+   "Limpeza e higienização de ar condicionado em Porto Alegre"
+  ],
+  "h2": [
+   "Como funciona a higienização",
+   "Por que o ar suja rápido em Porto Alegre",
+   "Sinais de que está na hora",
+   "O que a higienização completa limpa",
+   "De quanto em quanto tempo limpar",
+   "Limpou e o problema continua?",
+   "Bairros de Porto Alegre",
+   "Perguntas sobre limpeza em Porto Alegre",
+   "Hora de limpar o ar em Porto Alegre?"
+  ],
+  "ids_negocio": [
+   "https://refrigeracaoschneider.com.br/#business"
+  ],
+  "links_internos_no_texto": 9,
+  "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
+  "og_title": "Limpeza de ar condicionado em Porto Alegre | Schneider Refrigeração",
+  "palavras": 672,
+  "robots": "",
+  "tipos": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "HVACBusiness",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "titulo": "Limpeza de Ar Condicionado em Porto Alegre | Schneider"
  },
  "/limpeza-e-higienizacao/": {
   "canonical": "https://refrigeracaoschneider.com.br/limpeza-e-higienizacao/",
   "descricao": "Higienização de ar condicionado em Porto Alegre e região metropolitana: limpeza completa da serpentina, bandeja, dreno e turbina, que elimina fungos, ácaros e cheiro ruim. Orçamento grátis pelo WhatsApp.",
   "h1": [
-   "Higienização e limpeza de ar condicionado em Porto Alegre e região"
+   "Higienização e limpeza de ar condicionado"
   ],
   "h2": [
    "Seu ar está pedindo limpeza quando...",
@@ -862,10 +973,10 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 15,
+  "links_internos_no_texto": 17,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
-  "og_title": "Higienização e limpeza de ar condicionado em Porto Alegre e região | Schneider Refrigeração",
-  "palavras": 797,
+  "og_title": "Higienização e limpeza de ar condicionado | Schneider Refrigeração",
+  "palavras": 828,
   "robots": "",
   "tipos": [
    "Answer",
@@ -877,13 +988,13 @@
    "Service",
    "State"
   ],
-  "titulo": "Higienização e Limpeza de Ar Condicionado em Porto Alegre e Região | Schneider Refrigeração"
+  "titulo": "Higienização e Limpeza de Ar Condicionado | Schneider Refrigeração"
  },
  "/manutencao-e-conserto/": {
   "canonical": "https://refrigeracaoschneider.com.br/manutencao-e-conserto/",
   "descricao": "Assistência técnica, manutenção e conserto de ar condicionado em Porto Alegre e região. Ar não gela, pinga ou desliga sozinho? Diagnóstico e orçamento no local.",
   "h1": [
-   "Manutenção e conserto de ar condicionado em Porto Alegre"
+   "Manutenção e conserto de ar condicionado"
   ],
   "h2": [
    "Reconhece algum desses problemas?",
@@ -896,10 +1007,10 @@
   "ids_negocio": [
    "https://refrigeracaoschneider.com.br/#business"
   ],
-  "links_internos_no_texto": 21,
+  "links_internos_no_texto": 23,
   "og_image": "https://refrigeracaoschneider.com.br/img/og.jpg",
-  "og_title": "Manutenção e conserto de ar condicionado em Porto Alegre | Schneider Refrigeração",
-  "palavras": 761,
+  "og_title": "Manutenção e conserto de ar condicionado | Schneider Refrigeração",
+  "palavras": 795,
   "robots": "",
   "tipos": [
    "Answer",
@@ -911,7 +1022,7 @@
    "Service",
    "State"
   ],
-  "titulo": "Manutenção e Conserto de Ar Condicionado em Porto Alegre | Schneider Refrigeração"
+  "titulo": "Manutenção e Conserto de Ar Condicionado | Schneider Refrigeração"
  },
  "/politica-de-privacidade/": {
   "canonical": "https://refrigeracaoschneider.com.br/politica-de-privacidade/",
@@ -998,6 +1109,6 @@
    "HVACBusiness",
    "ListItem"
   ],
-  "titulo": "Sobre a Schneider Refrigeração | Ar Condicionado em Porto Alegre e Região"
+  "titulo": "Sobre a Schneider Refrigeração | Quem Somos"
  }
 }
